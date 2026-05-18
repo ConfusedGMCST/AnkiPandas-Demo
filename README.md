@@ -1,6 +1,6 @@
 # AnkiPandas Demo
 
-**Dataviewer for your anki sets**
+**Dataviewer for your Anki decks**
 
 Anki is an application / service that you can make or study from existing flashcards.
 It also has a neat little library called Ankipandas that you can use for simple data analysis.
